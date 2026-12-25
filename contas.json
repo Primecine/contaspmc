@@ -1,7 +1,8 @@
 [
-{
-"nome": "adm",
-"email": "lula",
-"data": "25-12-2026"
-}
+  {
+    "nome": "adm",
+    "email": "seuemail@gmail.com",
+    "senha": "lula",
+    "data": "25-12-2026"
+  }
 ]
